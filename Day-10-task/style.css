@@ -1,0 +1,161 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100vh;
+    width: 100%;
+    background: #f5f9fa;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+  
+    gap: 30px;
+}
+body {
+    overflow: auto;
+}
+.nav, .about-section, .edu, .skills {
+    padding: 40px 0;
+}
+.nav, .about-section, .edu, .skills {
+    flex-grow: 1;
+}
+
+
+.nav{
+    color: white;
+    min-height: 30vh;
+    width: 100%;
+    background-color: #1b2433;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.nav h1{
+    font-size: 4vw;
+    font-weight: 400;
+}
+.nav h3{
+    font-weight: 500;
+    font-size: 1.2vw;
+}
+
+.about-section{
+    min-height: 25vh;
+    width: 80%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.about-section h3{
+    font-size: 40px;
+    font-weight: 600;
+}
+.about-section p{
+    font-size:30px ;
+    font-weight: 400;
+}
+
+.edu{
+        min-height: 30vh;
+    width: 80%;
+    background-color: #ebe6fe;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.edu h3{
+        font-size: 40px;
+    font-weight: 600;
+}
+
+.edu div{
+    background-color: white;
+    width: 80%;
+    padding: 20px;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.skills{
+    width: 80%;
+    min-height: 50vh;
+    background-color: #fef1bf;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    gap: 10px;
+}
+
+.skills h3{
+         font-size: 40px;
+    font-weight: 600;
+}
+.skills div{
+       background-color: white;
+    width: 80%;
+    padding: 20px;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+
+}
+.projects{
+     background-color:#ebe6fe;
+}
+
+.contact{
+    background-color: #d7fce3;
+}
+.projects,
+.contact{
+        width: 80%;
+    min-height: 46vh;
+   
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    gap: 10px;
+}
+
+.projects h3,
+.contact h3{
+      font-size: 40px;
+    font-weight: 600;
+}
+
+.projects div, .contact div{
+    background-color: white;
+    width: 80%;
+    padding: 20px;
+    font-size: 25px;
+    font-weight: 500;
+    text-align: center;
+
+}
+
+.footer{
+    background-color:  #1b2433;
+    width: 100%;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}

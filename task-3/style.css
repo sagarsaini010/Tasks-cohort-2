@@ -1,0 +1,90 @@
+@font-face {
+    font-family: hey;
+    src: url(./Intel_One_Mono/static/IntelOneMono-Light.ttf);
+}
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+    font-family: hey;
+   
+}
+
+.main .nav{
+    padding: 30px 40px;
+     display: flex;
+     justify-content: space-between;
+
+}
+
+.nav .left{
+
+    display: flex;
+    gap: 90px;
+}
+.nav .right{
+    display: flex;
+    gap: 90px;
+}
+
+
+.heading h1{
+    
+    position: absolute;
+    z-index: -100;
+    top: 0%;
+    left: 3%;
+    padding-left: 40px;
+    font-size: 400px;
+}
+
+.details{
+    position: absolute;
+    bottom: 20%;
+    left: 3%;
+    width: 30%;
+    line-height: 30px;
+}
+
+.bottom{
+    width: 90%;
+    position: absolute;
+    bottom: 5%;
+    left: 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+img{
+    position: absolute;
+    height: 200px;
+}
+
+#first{
+    top: 40%;
+    left: 80%;
+    height: 350px;
+}
+#third{
+    top: 65%;
+    left: 67%;
+    z-index: -1;
+}
+#second{
+    top: 42%;
+    left: 56%;
+    z-index: -2;
+    height: 300px;
+}

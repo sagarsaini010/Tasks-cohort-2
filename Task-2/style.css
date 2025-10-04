@@ -1,0 +1,63 @@
+@font-face {
+    font-family: hey;
+    src: url(./Silkscreen/Silkscreen-Regular.ttf);
+}
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%; 
+   
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+    background-image: url(https://lh3.googleusercontent.com/gg/AAHar4dAZsApn_ubnpx8otbYrUUjVzRZdfupnvJNFjc_LLCX-XzUl2ySJeex13wv61FrqFiV1IOT6ZUdamkYrCU3BMntxkmDfrn41oyPllkThmS8XVd1Xcsa_jh4WqC2gHvudVy5OaH22A75Xl62YXRZKAv65-ijZf9CJwOZk1ZDg6JfVv93wiI=s1024);
+    position: relative;
+    background-size: cover ;
+    background-position: center;
+    font-family: hey;
+    padding: 40px;
+}
+
+.main h1{
+
+    font-size: 80px;
+    color: #aaf2f4;
+    
+
+}
+
+.main .heading{
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.button{
+    color: white;
+    position: absolute;
+    bottom: 40px;
+    width: calc(100vw - 50px);
+    text-align: center;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.button p{
+    background-color: #162836;
+    border: 2px solid #aaf2f4;
+    padding: 15px 30px;
+    border-radius: 20px;
+   
+}
+
+.button:hover{
+    cursor: pointer;
+}
