@@ -1,0 +1,180 @@
+@font-face {
+    font-family: fancy;
+    src: url(./LavishlyYours-Regular.ttf);
+}
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    letter-spacing: 0.1rem;
+}
+
+.hero-section{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 50px 100px 1fr 100px;
+    grid-template-areas: "header1 header1"
+    "header2 header2"
+    "aside-left right-box"
+    "hero-footer hero-footer";
+
+    .header1{
+        height: 100%;
+        padding: 0 30px;
+        background-color: black;
+        color: white;
+        grid-area: header1;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .left{
+            span{
+                font-weight: 900;
+            }
+        }
+
+        .right{
+            display: flex;
+            gap: 40px;
+
+            a{
+                text-decoration: none;
+                color: white;
+            }
+        }
+    }
+
+    .header2{
+        background-color: #eaeaea;
+        grid-area: header2;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 30px;
+        .logo{
+            height: 100%;
+            width: 50%;
+            
+            img{
+                height: 100%;
+                width: 35%;
+                object-fit: cover;
+            }
+        }
+        .icon{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            .cart{
+                position: relative;
+
+                .pop{
+                    position: absolute;
+                    height: 70%;
+                    width: 70%;
+                    color: white;
+                    border-radius: 50%;
+                    text-align: center;
+                    background-color: red;
+                    top: -20%;
+                    right: -30%;
+                    font-size: 15px;
+                }
+            }
+            i{
+            font-size:25px;}
+        }
+
+    }
+
+    .aside-left{
+        background:linear-gradient(#e4e3df, #f1f1ef,#f6f5f3);
+        grid-area: aside-left;
+        .side-nav{
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            font-size: 20px;
+            a{
+                text-decoration: none;
+                color: black;
+                display: flex;
+                justify-content: space-between;
+
+                i{
+                    color: rgba(0, 0, 0, 0.542);
+                    font-size: 30px;
+                }
+            }
+        }
+
+    }
+    .right-box{
+        grid-area: right-box;
+        background-image: url(https://savorandfavor.com/wp-content/uploads/2025/02/shop32_home_slider2.jpg);
+        background-position: center;
+        background-size: cover;
+        position: relative;
+        .text{
+            position: absolute;
+            right: 20%;
+            top: 30%;
+           h2{
+            font-size: 70px;
+            font-family:fancy; 
+           } 
+           h1{
+            font-size: 100px;
+            font-family: Arial, Helvetica, sans-serif;
+           }
+
+           p{
+            font-weight: 900;
+
+            a{
+                border: 2px solid black;
+                padding: 10px 30px;
+                text-decoration: none;
+                color: black;
+            }
+           }
+
+        }
+    }
+    .hero-footer{
+        grid-area: hero-footer;
+        padding: 0 30px;
+        height: 100%;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        >div{
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            img{
+                height: 100px;
+                width: 100px;
+            }
+          .text{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;}
+        }
+        
+    }
+}
+

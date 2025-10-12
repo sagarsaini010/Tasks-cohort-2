@@ -1,0 +1,162 @@
+@font-face {
+  font-family: fancy;
+  src: url(./LavishlyYours-Regular.ttf);
+}
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  letter-spacing: 0.1rem;
+}
+
+.hero-section {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  grid-template-rows: 50px 100px 1fr 100px;
+  grid-template-areas: "header1 header1" "header2 header2" "aside-left right-box" "hero-footer hero-footer";
+}
+.hero-section .header1 {
+  height: 100%;
+  padding: 0 30px;
+  background-color: black;
+  color: white;
+  grid-area: header1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero-section .header1 .left span {
+  font-weight: 900;
+}
+.hero-section .header1 .right {
+  display: flex;
+  gap: 40px;
+}
+.hero-section .header1 .right a {
+  text-decoration: none;
+  color: white;
+}
+.hero-section .header2 {
+  background-color: #eaeaea;
+  grid-area: header2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+}
+.hero-section .header2 .logo {
+  height: 100%;
+  width: 50%;
+}
+.hero-section .header2 .logo img {
+  height: 100%;
+  width: 35%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.hero-section .header2 .icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.hero-section .header2 .icon .cart {
+  position: relative;
+}
+.hero-section .header2 .icon .cart .pop {
+  position: absolute;
+  height: 70%;
+  width: 70%;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  background-color: red;
+  top: -20%;
+  right: -30%;
+  font-size: 15px;
+}
+.hero-section .header2 .icon i {
+  font-size: 25px;
+}
+.hero-section .aside-left {
+  background: linear-gradient(#e4e3df, #f1f1ef, #f6f5f3);
+  grid-area: aside-left;
+}
+.hero-section .aside-left .side-nav {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 20px;
+}
+.hero-section .aside-left .side-nav a {
+  text-decoration: none;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+}
+.hero-section .aside-left .side-nav a i {
+  color: rgba(0, 0, 0, 0.542);
+  font-size: 30px;
+}
+.hero-section .right-box {
+  grid-area: right-box;
+  background-image: url(https://savorandfavor.com/wp-content/uploads/2025/02/shop32_home_slider2.jpg);
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+.hero-section .right-box .text {
+  position: absolute;
+  right: 20%;
+  top: 30%;
+}
+.hero-section .right-box .text h2 {
+  font-size: 70px;
+  font-family: fancy;
+}
+.hero-section .right-box .text h1 {
+  font-size: 100px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.hero-section .right-box .text p {
+  font-weight: 900;
+}
+.hero-section .right-box .text p a {
+  border: 2px solid black;
+  padding: 10px 30px;
+  text-decoration: none;
+  color: black;
+}
+.hero-section .hero-footer {
+  grid-area: hero-footer;
+  padding: 0 30px;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero-section .hero-footer > div {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.hero-section .hero-footer > div img {
+  height: 100px;
+  width: 100px;
+}
+.hero-section .hero-footer > div .text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}/*# sourceMappingURL=style.css.map */
