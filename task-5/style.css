@@ -1,0 +1,117 @@
+@font-face {
+    font-family: dot;
+    src: url(./Ndot-55-DoenNkNm.ttf);
+}
+
+@font-face {
+    font-family: hell;
+    src: url(./korataki-rg-3cf0d889.ttf);
+}
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+.container{
+    background-color: black;
+    width: 100%;
+    height: 130px;
+    padding: 10px 35px;
+}
+.container header{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .left{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .left .png1 img{
+margin-top: 7%;
+}
+
+header .left .logo{
+    position: absolute;
+    top: 2.8rem;
+    left: 5.9rem;
+    font-size: 4rem;
+    font-family: dot;
+    letter-spacing: .1rem;
+}
+.center{
+    /* margin-right: 40px; */
+    width: 40%;
+    padding-right: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: aqua; */
+}
+.center .png2 img{
+    height: 4rem;
+    /* margin-right: 290px; */
+}
+
+.center .search{
+    position: absolute;
+    background-color: transparent;
+}
+
+.center .search input{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 1.2rem;
+    padding: 5px 15px;
+}
+
+input[type="search"]::placeholder {
+  color: gray;
+  font-size: 1.2rem;
+  font-weight: 100;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container .right{
+   display: flex;
+   align-items: center;
+   justify-content: center; 
+   gap: 2rem;
+   position: relative;
+   
+}
+
+.container .right img{
+    height: 4rem;
+}
+.container .right div{
+position: absolute;
+font-size: 1.1rem;
+font-family: hell ;
+}
+
+.container .right .right-text1{
+    top: 1.4rem;
+    left: 2.6rem;
+}
+
+.container .right .right-text3{
+    top: 1.4rem;
+    right: 1.5rem;
+}
+
