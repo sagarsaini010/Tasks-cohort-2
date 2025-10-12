@@ -1,0 +1,59 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(#222,#2222,black) ;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+
+    section{
+        height: 100%;
+        flex-grow: 1;
+        transition: all .5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    section:hover{
+        flex-grow: 2;
+       
+    }
+
+    section:nth-child(1){
+
+        background-image: url(https://i.pinimg.com/736x/48/48/f1/4848f19c1f4e6a5a1ec9824f316bb8f5.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+    section:nth-child(2){
+
+        background-image: url(https://i.pinimg.com/1200x/10/5a/60/105a601c7d530f459c0544317a4f673a.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+    section:nth-child(3){
+        background-image: url(https://i.pinimg.com/1200x/a1/5c/27/a15c27b0ed7289840abe64c547ea76cf.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+    section:nth-child(4){
+        background-image: url(https://i.pinimg.com/1200x/6f/15/98/6f1598a403cbdf564efbf28b31a65de8.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+    section:nth-child(5){
+        background-image: url(https://i.pinimg.com/1200x/cc/09/2c/cc092c2f8dabce91df1f16f60df0628c.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+}
